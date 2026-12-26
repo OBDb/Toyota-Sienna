@@ -1,0 +1,9 @@
+# Synthetic decoding examples.
+command_id: 7E1.7E9.2182|f=2011
+test_cases:
+- expected_values:
+    SIENNA_ATF_T_7E1: 61.25
+  response: '7E90461826540'
+- expected_values:
+    SIENNA_ATF_T_7E1: -5.75
+  response: '7E90461822240'
